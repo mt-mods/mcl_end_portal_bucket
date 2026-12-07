@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-07 21:43-0500\n"
-"PO-Revision-Date: 2026-12-01 20:46+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 11:21+0000\n"
+"Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "mcl_end_portal_bucket/de/>\n"
 "Language: de\n"
@@ -21,16 +21,16 @@ msgstr ""
 
 #: init.lua:18
 msgid "Bucket of End Portal"
-msgstr ""
+msgstr "Eimer des Endportals"
 
 #: init.lua:19
 msgid "This bucket contains end portal which can be placed."
-msgstr ""
+msgstr "Dieser Eimer enthält ein platzierbares Endportal."
 
 #: init.lua:20
 msgid "Place it to empty the bucket and place an end portal."
-msgstr ""
+msgstr "Platzieren, um den Eimer zu leeren und ein Endportal zu platzieren."
 
 #: init.lua:21
 msgid "Used to place end portal."
-msgstr ""
+msgstr "Benutzt, um Endportal zu platzieren."
